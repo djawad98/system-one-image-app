@@ -6,7 +6,7 @@
 	let url = $state('');
 	let country = $state('iran');
 	let seconds = $state(30);
-	let threshold = $state(0.5);
+	let threshold = $state(0.85);
 	let cooldown = $state(5); // minutes of quiet after the user silences the alarm
 	let ringing = $state(false);
 	let running = $state(false);
