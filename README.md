@@ -2,7 +2,7 @@
 
 A Svelte 5 app that watches Aparat Sport live-preview images and rings when a selected country appears on the scoreboard. Clef returns a detection probability; the default alert threshold is **85%**.
 
-[Project post](https://lnkd.in/p/dbNVZsd3) · [Portfolio](https://djawadg.ir/)
+[Project post](https://lnkd.in/p/dbNVZsd3) · [Architecture walkthrough](https://djawadg.ir/work/system-one-image-app/#walkthrough) · [CI checks](https://github.com/djawad98/system-one-image-app/actions/workflows/check.yml)
 
 ## Run
 
@@ -42,4 +42,6 @@ npm run build
 npm run preview
 ```
 
-Vite proxies Aparat’s JSON API during development and preview. Static hosting needs an equivalent `/aparat-api` rewrite; the proxy is not bundled into the static output. Tests cover preview URL handling.
+Vite proxies Aparat’s JSON API during development and preview. Static hosting needs an equivalent `/aparat-api` rewrite; the proxy is not bundled into the static output.
+
+`npm test` checks preview URL validation, match ID extraction, and preview lookup without a live stream or Clef endpoint. GitHub Actions runs the tests and builds the app on pushes and pull requests.
