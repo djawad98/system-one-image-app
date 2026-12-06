@@ -45,3 +45,7 @@ npm run preview
 Vite proxies Aparat’s JSON API during development and preview. Static hosting needs an equivalent `/aparat-api` rewrite; the proxy is not bundled into the static output.
 
 `npm test` checks preview URL validation, match ID extraction, and preview lookup without a live stream or Clef endpoint. GitHub Actions runs the tests and builds the app on pushes and pull requests.
+
+## License
+
+The app's source code is available under the [MIT License](LICENSE). Third-party services and stream content are subject to their own terms.
