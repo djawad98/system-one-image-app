@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { uuidFromUrl, findPreview, directPreview } from './aparat.js';
+import { uuidFromUrl, findPreview, directPreview } from '../src/lib/aparat.js';
 
 const img = 'https://live.cdn.asset.aparatsport.ir/b72fc6ed6d15e46c09a0606135dcd436/preview/aparatsport8_large.jpg?71042';
 assert.equal(directPreview(img), img);
